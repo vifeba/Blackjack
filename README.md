@@ -24,4 +24,4 @@ Juego de Blackjack contra la banca hecho en **Unity** con **C#**. Fue mi proyect
 
 ## Autor
 
-Vicent Fenoll Barceló · [GitHub](https://github.com/vi-fe-ba)
+Vicent Fenoll Barceló · [GitHub](https://github.com/vifeba)
