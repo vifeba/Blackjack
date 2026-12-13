@@ -1,0 +1,1630 @@
+fileFormatVersion: 2
+guid: 1b29361c2d9ad924f9f86d3bb3d9cce2
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5147394831031736378
+    second: cartas_sprite_sheet_0
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: cartas_sprite_sheet_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 613
+        width: 98
+        height: 153
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a381456a3583f6740800000000000000
+      internalID: 5147394831031736378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cartas_sprite_sheet_1
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 613
+        width: 98
+        height: 153
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 97659c929e439e44ab690ed44fe49623
+      internalID: 381446362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cartas_sprite_sheet_2
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 613
+        width: 98
+        height: 153
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c2c5d3bcf5a5b8d42911a6dbefc937e7
+      internalID: -1889214865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cartas_sprite_sheet_3
+      rect:
+        serializedVersion: 2
+        x: 294
+        y: 613
+        width: 98
+        height: 153
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 483ce224eac0a7244bd4878c8f2be5ae
+      internalID: -1191661482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cartas_sprite_sheet_4
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 613
+        width: 98
+        height: 153
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8b4cc8577dee0b04a8cdef8b7debcf9d
+      internalID: 323236834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cartas_sprite_sheet_5
+      rect:
+        serializedVersion: 2
+        x: 490
+        y: 613
+        width: 98
+        height: 153
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 16f5527835309f44eafebc2de00fed35
+      internalID: 1287580646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cartas_sprite_sheet_6
+      rect:
+        serializedVersion: 2
+        x: 588
+        y: 613
+        width: 98
+        height: 153
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f116599e38f2ffb438227e307521dba0
+      internalID: 1486226528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cartas_sprite_sheet_7
+      rect:
+        serializedVersion: 2
+        x: 686
+        y: 613
+        width: 98
+        height: 153
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 17f4f34d3376bef4890853cee46a0ff9
+      internalID: 611046168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cartas_sprite_sheet_8
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 613
+        width: 98
+        height: 153
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a57e465eef47e6141b02cf3e8a6d8ff3
+      internalID: -1701917631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cartas_sprite_sheet_9
+      rect:
+        serializedVersion: 2
+        x: 882
+        y: 613
+        width: 98
+        height: 153
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 37cee8ee63a3ecc48966daa3529e7f85
+      internalID: -2062209324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cartas_sprite_sheet_10
+      rect:
+        serializedVersion: 2
+        x: 980
+        y: 613
+        width: 98
+        height: 153
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 85bb412ec52c37e4bbd9b8c9b367cd6b
+      internalID: 1444412184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cartas_sprite_sheet_11
+      rect:
+        serializedVersion: 2
+        x: 1078
+        y: 613
+        width: 98
+        height: 153
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e70d6a8c5bc732c4386cf5a13bc9228b
+      internalID: 1476169623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cartas_sprite_sheet_12
+      rect:
+        serializedVersion: 2
+        x: 1176
+        y: 613
+        width: 98
+        height: 153
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6bb988b1d9b6846409b3525944313c50
+      internalID: 1983917231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cartas_sprite_sheet_13
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 460
+        width: 98
+        height: 153
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ce1c937f5fb12b04699c2b63d0e1b553
+      internalID: 631762570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cartas_sprite_sheet_14
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 460
+        width: 98
+        height: 153
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 12970f635547b234bbb769b0f895c78c
+      internalID: -1003324344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cartas_sprite_sheet_15
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 460
+        width: 98
+        height: 153
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0864906f773099c4184815dd11defb54
+      internalID: -407895789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cartas_sprite_sheet_16
+      rect:
+        serializedVersion: 2
+        x: 294
+        y: 460
+        width: 98
+        height: 153
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 57b673c76d89d5b4fbec5a508369035d
+      internalID: 611172172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cartas_sprite_sheet_17
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 460
+        width: 98
+        height: 153
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8feb859534ea656478d9a34b2a16730a
+      internalID: 746517146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cartas_sprite_sheet_18
+      rect:
+        serializedVersion: 2
+        x: 490
+        y: 460
+        width: 98
+        height: 153
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5414f01f9b7de294b8b7c02b5ea466c6
+      internalID: 2095713490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cartas_sprite_sheet_19
+      rect:
+        serializedVersion: 2
+        x: 588
+        y: 460
+        width: 98
+        height: 153
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1638388b0bbdb9e46815ce2a07a30b35
+      internalID: -256735037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cartas_sprite_sheet_20
+      rect:
+        serializedVersion: 2
+        x: 686
+        y: 460
+        width: 98
+        height: 153
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 337886e398b2f7240b21cba78222ed24
+      internalID: -994654186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cartas_sprite_sheet_21
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 460
+        width: 98
+        height: 153
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e04bf97b6971bc844b1daf6659e03ca9
+      internalID: -977767535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cartas_sprite_sheet_22
+      rect:
+        serializedVersion: 2
+        x: 882
+        y: 460
+        width: 98
+        height: 153
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 61194d6160f62b243bf7f8005ec87bb1
+      internalID: -865217174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cartas_sprite_sheet_23
+      rect:
+        serializedVersion: 2
+        x: 980
+        y: 460
+        width: 98
+        height: 153
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0c0afc4d043ec094e89686e539e65491
+      internalID: -1504392155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cartas_sprite_sheet_24
+      rect:
+        serializedVersion: 2
+        x: 1078
+        y: 460
+        width: 98
+        height: 153
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fad844eb26281d447a9e8a5ecc88c21e
+      internalID: 1243552750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cartas_sprite_sheet_25
+      rect:
+        serializedVersion: 2
+        x: 1176
+        y: 460
+        width: 98
+        height: 153
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4b910da15a6d8ef4bb1eb8423737bfba
+      internalID: 757676621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cartas_sprite_sheet_26
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 307
+        width: 98
+        height: 153
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c9585217a30a4c641a685aa08498f6f0
+      internalID: 665211579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cartas_sprite_sheet_27
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 307
+        width: 98
+        height: 153
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ec193445039f3a8429419d943c79e862
+      internalID: -86513745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cartas_sprite_sheet_28
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 307
+        width: 98
+        height: 153
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 30ade81692fae1c46abcd0655040ab14
+      internalID: 1069180245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cartas_sprite_sheet_29
+      rect:
+        serializedVersion: 2
+        x: 294
+        y: 307
+        width: 98
+        height: 153
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7d6b54289952e12479361ba5d15e5c58
+      internalID: 600132004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cartas_sprite_sheet_30
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 307
+        width: 98
+        height: 153
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d84949340ddce38458cb1d67d52b785c
+      internalID: 1237145085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cartas_sprite_sheet_31
+      rect:
+        serializedVersion: 2
+        x: 490
+        y: 307
+        width: 98
+        height: 153
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8adb6fb8418be0e45966585bd6b0d0ea
+      internalID: 1637864648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cartas_sprite_sheet_32
+      rect:
+        serializedVersion: 2
+        x: 588
+        y: 307
+        width: 98
+        height: 153
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3b6fb15bdb7209a45bc822fd0e0fa42e
+      internalID: -1301360693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cartas_sprite_sheet_33
+      rect:
+        serializedVersion: 2
+        x: 686
+        y: 307
+        width: 98
+        height: 153
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c58debddb542072468b5f6ae6ec39692
+      internalID: -1361024945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cartas_sprite_sheet_34
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 307
+        width: 98
+        height: 153
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 780360ad2bc74a743b807c8ef7e3329b
+      internalID: 1662376145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cartas_sprite_sheet_35
+      rect:
+        serializedVersion: 2
+        x: 882
+        y: 307
+        width: 98
+        height: 153
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d3df1b90fcfafef40a44dedaa11b046b
+      internalID: 103096316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cartas_sprite_sheet_36
+      rect:
+        serializedVersion: 2
+        x: 980
+        y: 307
+        width: 98
+        height: 153
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c16160853d7982447b64309daffd1ff5
+      internalID: 588843854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cartas_sprite_sheet_37
+      rect:
+        serializedVersion: 2
+        x: 1078
+        y: 307
+        width: 98
+        height: 153
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 14ef17c0333f7914480da9c01b1dda37
+      internalID: -647697333
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cartas_sprite_sheet_38
+      rect:
+        serializedVersion: 2
+        x: 1176
+        y: 307
+        width: 98
+        height: 153
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b34188e7d8cd4b54a9756175342b862c
+      internalID: 633423315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cartas_sprite_sheet_39
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 154
+        width: 98
+        height: 153
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 791b22a78d239ee48a411b3e2d6260cc
+      internalID: 1918819105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cartas_sprite_sheet_40
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 154
+        width: 98
+        height: 153
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cc1e29cfe91aedf4c97b9e4ba989a3eb
+      internalID: 1457957652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cartas_sprite_sheet_41
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 154
+        width: 98
+        height: 153
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cc8aca15902a69144b3edb4019778035
+      internalID: 439071024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cartas_sprite_sheet_42
+      rect:
+        serializedVersion: 2
+        x: 294
+        y: 154
+        width: 98
+        height: 153
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f6c4a669f652c864bbfb3654ef6df236
+      internalID: -97060283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cartas_sprite_sheet_43
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 154
+        width: 98
+        height: 153
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3089a9e0f7663b144a27b1f07ca2dd19
+      internalID: -505720213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cartas_sprite_sheet_44
+      rect:
+        serializedVersion: 2
+        x: 490
+        y: 154
+        width: 98
+        height: 153
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4e9d5ff4a890c7c45b86ad6f66d030ae
+      internalID: -595969679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cartas_sprite_sheet_45
+      rect:
+        serializedVersion: 2
+        x: 588
+        y: 154
+        width: 98
+        height: 153
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7683c65fb01227f4cb405eef68c7154f
+      internalID: 1607707482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cartas_sprite_sheet_46
+      rect:
+        serializedVersion: 2
+        x: 686
+        y: 154
+        width: 98
+        height: 153
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: efc74576c5f539a4889b17b78ed1df78
+      internalID: -1025966246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cartas_sprite_sheet_47
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 154
+        width: 98
+        height: 153
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 21727c039d6a525438158a5138fd6518
+      internalID: 439034887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cartas_sprite_sheet_48
+      rect:
+        serializedVersion: 2
+        x: 882
+        y: 154
+        width: 98
+        height: 153
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 566a3006d070db34f980a974287f7ba2
+      internalID: 657801925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cartas_sprite_sheet_49
+      rect:
+        serializedVersion: 2
+        x: 980
+        y: 154
+        width: 98
+        height: 153
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 08ca5cf6f1296cb4499ebb641ab9a2c5
+      internalID: 1728214650
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cartas_sprite_sheet_50
+      rect:
+        serializedVersion: 2
+        x: 1078
+        y: 154
+        width: 98
+        height: 153
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d399028a9758ca34d8eeb6988613b372
+      internalID: 103111649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cartas_sprite_sheet_51
+      rect:
+        serializedVersion: 2
+        x: 1176
+        y: 154
+        width: 98
+        height: 153
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b7ed5d87fd976b24f909bbc04ad684db
+      internalID: 80900183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cartas_sprite_sheet_52
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1
+        width: 98
+        height: 153
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fc1c5baa009f2e04a95ec46de0b7bd94
+      internalID: -2117813353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cartas_sprite_sheet_53
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 1
+        width: 98
+        height: 153
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2d686c26f2e7f4c429a05d9b8fe43e6d
+      internalID: -529051953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cartas_sprite_sheet_54
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 1
+        width: 98
+        height: 153
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c05b768c0ccc7d444b194388f259b193
+      internalID: 1582166039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cartas_sprite_sheet_55
+      rect:
+        serializedVersion: 2
+        x: 294
+        y: 1
+        width: 98
+        height: 153
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9a895f96ed7fe834292872744c6a0a93
+      internalID: 1787215869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cartas_sprite_sheet_56
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 1
+        width: 98
+        height: 153
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2a5e86a66578a9344b4a1afa714e6547
+      internalID: -1562078145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cartas_sprite_sheet_57
+      rect:
+        serializedVersion: 2
+        x: 490
+        y: 1
+        width: 98
+        height: 153
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5166019df5db7064fa58c43375c13f33
+      internalID: 1535073234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cartas_sprite_sheet_58
+      rect:
+        serializedVersion: 2
+        x: 588
+        y: 1
+        width: 98
+        height: 153
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7217add2b026dd542879b9a7af8e86d8
+      internalID: 775668848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cartas_sprite_sheet_59
+      rect:
+        serializedVersion: 2
+        x: 686
+        y: 1
+        width: 98
+        height: 153
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0559124dbbd3ffa488401741977ed1ca
+      internalID: 1381743746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cartas_sprite_sheet_60
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 1
+        width: 98
+        height: 153
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d2e51ecdeeecb904280bf41f7099fd7b
+      internalID: 868758050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cartas_sprite_sheet_61
+      rect:
+        serializedVersion: 2
+        x: 882
+        y: 1
+        width: 98
+        height: 153
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e6d71b2b995a4c34e83e37ffef1b3115
+      internalID: 1648974359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cartas_sprite_sheet_62
+      rect:
+        serializedVersion: 2
+        x: 980
+        y: 1
+        width: 98
+        height: 153
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 824404583cc31df41aaf592b2c930956
+      internalID: -1859742380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cartas_sprite_sheet_63
+      rect:
+        serializedVersion: 2
+        x: 1078
+        y: 1
+        width: 98
+        height: 153
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: da832c1a09f8db640b9017b968583704
+      internalID: -1708288585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cartas_sprite_sheet_64
+      rect:
+        serializedVersion: 2
+        x: 1176
+        y: 1
+        width: 98
+        height: 153
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1b804d2b3af540a4797bdef07feb2735
+      internalID: 339100906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 3c7bc6f5160da514db78c5eb0f25c40d
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":13.0,"y":5.0},"gridSpriteSize":{"x":98.0,"y":153.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      cartas_sprite_sheet_0: 5147394831031736378
+      cartas_sprite_sheet_1: 381446362
+      cartas_sprite_sheet_10: 1444412184
+      cartas_sprite_sheet_11: 1476169623
+      cartas_sprite_sheet_12: 1983917231
+      cartas_sprite_sheet_13: 631762570
+      cartas_sprite_sheet_14: -1003324344
+      cartas_sprite_sheet_15: -407895789
+      cartas_sprite_sheet_16: 611172172
+      cartas_sprite_sheet_17: 746517146
+      cartas_sprite_sheet_18: 2095713490
+      cartas_sprite_sheet_19: -256735037
+      cartas_sprite_sheet_2: -1889214865
+      cartas_sprite_sheet_20: -994654186
+      cartas_sprite_sheet_21: -977767535
+      cartas_sprite_sheet_22: -865217174
+      cartas_sprite_sheet_23: -1504392155
+      cartas_sprite_sheet_24: 1243552750
+      cartas_sprite_sheet_25: 757676621
+      cartas_sprite_sheet_26: 665211579
+      cartas_sprite_sheet_27: -86513745
+      cartas_sprite_sheet_28: 1069180245
+      cartas_sprite_sheet_29: 600132004
+      cartas_sprite_sheet_3: -1191661482
+      cartas_sprite_sheet_30: 1237145085
+      cartas_sprite_sheet_31: 1637864648
+      cartas_sprite_sheet_32: -1301360693
+      cartas_sprite_sheet_33: -1361024945
+      cartas_sprite_sheet_34: 1662376145
+      cartas_sprite_sheet_35: 103096316
+      cartas_sprite_sheet_36: 588843854
+      cartas_sprite_sheet_37: -647697333
+      cartas_sprite_sheet_38: 633423315
+      cartas_sprite_sheet_39: 1918819105
+      cartas_sprite_sheet_4: 323236834
+      cartas_sprite_sheet_40: 1457957652
+      cartas_sprite_sheet_41: 439071024
+      cartas_sprite_sheet_42: -97060283
+      cartas_sprite_sheet_43: -505720213
+      cartas_sprite_sheet_44: -595969679
+      cartas_sprite_sheet_45: 1607707482
+      cartas_sprite_sheet_46: -1025966246
+      cartas_sprite_sheet_47: 439034887
+      cartas_sprite_sheet_48: 657801925
+      cartas_sprite_sheet_49: 1728214650
+      cartas_sprite_sheet_5: 1287580646
+      cartas_sprite_sheet_50: 103111649
+      cartas_sprite_sheet_51: 80900183
+      cartas_sprite_sheet_52: -2117813353
+      cartas_sprite_sheet_53: -529051953
+      cartas_sprite_sheet_54: 1582166039
+      cartas_sprite_sheet_55: 1787215869
+      cartas_sprite_sheet_56: -1562078145
+      cartas_sprite_sheet_57: 1535073234
+      cartas_sprite_sheet_58: 775668848
+      cartas_sprite_sheet_59: 1381743746
+      cartas_sprite_sheet_6: 1486226528
+      cartas_sprite_sheet_60: 868758050
+      cartas_sprite_sheet_61: 1648974359
+      cartas_sprite_sheet_62: -1859742380
+      cartas_sprite_sheet_63: -1708288585
+      cartas_sprite_sheet_64: 339100906
+      cartas_sprite_sheet_7: 611046168
+      cartas_sprite_sheet_8: -1701917631
+      cartas_sprite_sheet_9: -2062209324
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
